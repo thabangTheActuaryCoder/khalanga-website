@@ -1,0 +1,13 @@
+---
+title: "Curriculum Vitae"
+subtitle: "Thabang Bongani Junior Baloyi — Senior ML Engineer @ Momentum · Lecturer @ NWU (CBMI) · Ph.D. Candidate (UP)"
+page-layout: full
+---
+
+[Download Mixed CV (PDF) &rarr;](static/Thabang-Baloyi-CV.pdf){.btn-khalanga target="_blank"}
+[Quant & Analytics CV](static/Thabang-Baloyi-Quant-CV.pdf){.btn-khalanga-outline target="_blank"}
+[Academic CV](static/Thabang-Baloyi-Academic-CV.pdf){.btn-khalanga-outline target="_blank"}
+
+<br>
+
+<iframe src="static/Thabang-Baloyi-CV.pdf" width="100%" height="920px" style="border: 1px solid rgba(0,38,66,0.16); border-radius: 10px;" title="Thabang Baloyi — Mixed Curriculum Vitae (PDF)"></iframe>

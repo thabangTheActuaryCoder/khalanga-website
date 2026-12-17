@@ -20,9 +20,8 @@ I am always glad to connect about **AI engineering**, **quantitative finance & a
   <li><span class="fa-li"><i class="fa-solid fa-location-dot"></i></span><strong>Location:</strong> Cape Town, South Africa (English &amp; Xitsonga)</li>
 </ul>
 
-[Quant & Analytics CV (PDF)](static/Thabang-Baloyi-CV.pdf){.btn-khalanga target="_blank"}
-[Mixed CV](static/Thabang-Baloyi-Mixed-CV.pdf){.btn-khalanga-outline target="_blank"}
-[Academic CV](static/Thabang-Baloyi-Academic-CV.pdf){.btn-khalanga-outline target="_blank"}
+[View Mixed CV Online &rarr;](cv.qmd){.btn-khalanga}
+[Download Mixed CV (PDF)](static/Thabang-Baloyi-CV.pdf){.btn-khalanga-outline target="_blank"}
 
 :::
 

@@ -1,6 +1,6 @@
 ---
 title: "Thabang Baloyi"
-subtitle: "AI Engineer · Actuarial Researcher · PhD Candidate"
+subtitle: "Senior ML Engineer @ Momentum · Lecturer @ NWU (CBMI)"
 image: ../assets/img/thabang-portrait.jpg
 image-alt: "Portrait of Thabang Bongani Junior Baloyi wearing a grey flat cap, tinted round glasses, cognac turtleneck, and UCT BSc Honours academic gown on stone steps"
 
@@ -24,8 +24,8 @@ about:
       href: mailto:baloyibongani1@gmail.com
     - icon: file-earmark-text-fill
       text: " "
-      aria-label: "Download CV"
-      href: ../static/Thabang-Baloyi-CV.pdf
+      aria-label: "View Mixed CV"
+      href: ../cv.qmd
     - icon: universal-access
       text: " "
       aria-label: "Accessibility"
@@ -96,11 +96,11 @@ resources:
 
 Thanks for stopping by!
 
-I work as a **Senior Full-Stack AI Engineer** at **4S4**, and I am pursuing a **Ph.D. in Mathematical Statistics** at the **University of Pretoria**. My work sits at the intersection of rigorous statistical theory, actuarial modelling, and end-to-end production AI systems.
+I work as a **Senior Machine Learning Engineer** at **Momentum** and serve as a **Lecturer** at **North-West University** in the **Centre for Business Mathematics and Informatics (CBMI)**, while pursuing a **Ph.D. in Mathematical Statistics** at the **University of Pretoria**. My work sits at the intersection of rigorous statistical theory, actuarial risk modelling, university teaching, and production machine learning systems.
 
-Outside of engineering and research, I build open-source study books, worked solutions, and LaTeX Beamer lectures for South African actuarial candidates through the [Khalanga Actuarial Series](../courses/index.qmd). Explore my quantitative research in [publications](../publication/index.qmd) or browse production code in [projects](../project/index.qmd).
+Outside of industry and lecturing, I build open-source study books, worked solutions, and LaTeX Beamer lectures for South African actuarial candidates through the [Khalanga Actuarial Series](../courses/index.qmd). Explore my dissertations and research in [publications](../publication/index.qmd) or browse production code in [projects](../project/index.qmd).
 
-Get in touch by [sending me a note](../contact.qmd) — or download my recent CV ([Quant & Analytics CV](../static/Thabang-Baloyi-CV.pdf) · [Mixed CV](../static/Thabang-Baloyi-Mixed-CV.pdf) · [Academic CV](../static/Thabang-Baloyi-Academic-CV.pdf))! <i class="fa-solid fa-feather-pointed" aria-hidden="true"></i>
+Get in touch by [sending me a note](../contact.qmd) — or view my [Mixed CV online](../cv.qmd) ([Download PDF](../static/Thabang-Baloyi-CV.pdf))! <i class="fa-solid fa-feather-pointed" aria-hidden="true"></i>
 
 :::
 
@@ -110,12 +110,14 @@ Get in touch by [sending me a note](../contact.qmd) — or download my recent CV
 
 ::: {.g-col-6 #about-me-1}
 
-**Quantitative modeller, educator, and full-stack AI engineer driven by first-principles mathematics and reproducible code.**
+**Quantitative modeller, university lecturer, and senior ML engineer driven by first-principles mathematics and reproducible code.**
 
-Across insurance, banking, defence, and university teaching, I combine statistical and actuarial risk modelling with production software engineering — working daily in **Python**, **R**, **SQL**, **PyTorch**, **TensorFlow**, **Spark/Databricks**, **AWS**, and **Azure**. Alongside industry engineering, I have lectured Vector Calculus at **CPUT**, tutored mathematics at **UCT**, and publish open [ASSA board exam books](../courses/index.qmd) and [technical essays](../blog/index.qmd).
+Across financial services, insurance, and higher education, I combine statistical and actuarial risk modelling with production ML engineering — working daily in **Python**, **R**, **SQL**, **PyTorch**, **TensorFlow**, **Spark/Databricks**, **AWS**, and **Azure**. Alongside my roles at **Momentum** and **NWU (CBMI)**, I publish open [ASSA board exam books](../courses/index.qmd) and [technical essays](../blog/index.qmd).
 
 <ul class="fa-ul">
-  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Senior Full-Stack AI Engineer</strong> ∙ 4S4 (Cape Town) ∙ Jun 2026 – Present</li>
+  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Senior Machine Learning Engineer</strong> ∙ Momentum ∙ Present</li>
+  <li><span class="fa-li"><i class="fa-solid fa-chalkboard-user"></i></span><strong>Lecturer</strong> ∙ North-West University (CBMI) ∙ Present</li>
+  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Senior Full-Stack AI Engineer</strong> ∙ 4S4 (Cape Town) ∙ 2026</li>
   <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Artificial Intelligence Engineer</strong> ∙ Full Stack (Cape Town) ∙ Mar 2023 – May 2026</li>
   <li><span class="fa-li"><i class="fa-solid fa-chalkboard-user"></i></span><strong>Lecturer (Mathematics — Vector Calculus I)</strong> ∙ CPUT ∙ Aug – Dec 2025</li>
   <li><span class="fa-li"><i class="fa-solid fa-chalkboard-user"></i></span><strong>Teaching Assistant &amp; Tutor (Mathematics)</strong> ∙ UCT ∙ Feb 2022 – Jul 2025</li>

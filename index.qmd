@@ -1,7 +1,7 @@
 ---
 title: "Thabang Baloyi"
 pagetitle: "Thabang Baloyi — Khalanga"
-subtitle: "Senior Full-Stack AI Engineer &<br>Actuarial Researcher"
+subtitle: "Senior ML Engineer at Momentum &<br>Lecturer at NWU (CBMI)"
 image: assets/img/khalanga-crest.png
 image-alt: "Khalanga — The Actuary Coder circular gold-rimmed crest"
 
@@ -29,7 +29,7 @@ about:
     - icon: file-earmark-text-fill
       text: " "
       aria-label: "Curriculum Vitae"
-      href: static/Thabang-Baloyi-CV.pdf
+      href: cv.qmd
 
 page-layout: full
 
@@ -43,7 +43,7 @@ resources:
 
 ::: {#hero-heading}
 
-I am a quantitative modeller, AI engineer, and mathematical statistics PhD candidate building at the intersection of **actuarial science**, **deep learning**, and **open technical education**. My **research** explores deep learning for super-hedging in incomplete markets and explainable neural networks for insurance pricing. Through the **Khalanga Actuarial Series**, I publish open, interactive study books and Beamer lectures for the ASSA board exams.
+I am a **Senior Machine Learning Engineer at Momentum**, **Lecturer at North-West University (CBMI)**, and **Ph.D. candidate in Mathematical Statistics at the University of Pretoria**. My work bridges **actuarial risk modelling**, **Bayesian & explainable deep learning**, and **open technical education** — including the **Khalanga Actuarial Series** of interactive ASSA board exam books and Beamer lectures.
 
 [Learn more about me &rarr;](about/index.qmd){.about-links .subtitle}
 

@@ -7,17 +7,17 @@ project:
 website:
   title: "Thabang Baloyi"
   site-url: https://thabangbaloyi.vercel.app
-  description: "Senior Full-Stack AI Engineer, PhD Candidate in Mathematical Statistics, and Actuarial Researcher."
+  description: "Senior ML Engineer at Momentum, Lecturer at NWU (CBMI), PhD Candidate in Mathematical Statistics (UP), and Actuarial Researcher."
   favicon: assets/img/khalanga-favicon.png
   page-navigation: true
   back-to-top-navigation: true
   open-graph:
     title: "Thabang Baloyi — Khalanga"
-    description: "Senior Full-Stack AI Engineer, PhD Candidate in Mathematical Statistics, and Actuarial Researcher."
+    description: "Senior ML Engineer at Momentum, Lecturer at NWU (CBMI), PhD Candidate in Mathematical Statistics (UP), and Actuarial Researcher."
     image: assets/img/thabang-portrait.jpg
   twitter-card:
     title: "Thabang Baloyi — Khalanga"
-    description: "Senior Full-Stack AI Engineer, PhD Candidate in Mathematical Statistics, and Actuarial Researcher."
+    description: "Senior ML Engineer at Momentum, Lecturer at NWU (CBMI), PhD Candidate in Mathematical Statistics (UP), and Actuarial Researcher."
     image: assets/img/thabang-portrait.jpg
     card-style: summary_large_image
 
@@ -45,6 +45,9 @@ website:
       - text: Blog
         aria-label: "Technical Writing & Blog"
         href: blog/index.qmd
+      - text: CV
+        aria-label: "Curriculum Vitae"
+        href: cv.qmd
 
   page-footer:
     left: >-
@@ -55,7 +58,7 @@ website:
       <a class="footer-icon me-2" href="https://github.com/thabangTheActuaryCoder" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
       <a class="footer-icon me-2" href="https://orcid.org/0009-0004-7541-7959" title="ORCID" aria-label="ORCID" target="_blank" rel="noopener"><i class="fa-brands fa-orcid"></i></a>
       <a class="footer-icon me-2" href="mailto:baloyibongani1@gmail.com" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-      <a class="footer-icon me-2" href="/static/Thabang-Baloyi-CV.pdf" title="Curriculum Vitae (PDF)" aria-label="CV" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i></a>
+      <a class="footer-icon me-2" href="/cv.html" title="Curriculum Vitae" aria-label="CV"><i class="fa-solid fa-file-lines"></i></a>
     right:
       - text: "Accessibility"
         aria-label: "Accessibility Commitment"
