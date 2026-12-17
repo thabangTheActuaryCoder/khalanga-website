@@ -16,6 +16,9 @@ about:
     - icon: github
       aria-label: "GitHub"
       href: https://github.com/thabangTheActuaryCoder
+    - text: "<i class='fa-brands fa-orcid'></i>"
+      aria-label: "ORCID"
+      href: https://orcid.org/0009-0004-7541-7959
     - icon: envelope-fill
       aria-label: "Email"
       href: mailto:baloyibongani1@gmail.com

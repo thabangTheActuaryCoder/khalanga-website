@@ -13,8 +13,9 @@ image: "../../assets/img/cover-hons.png"
 [Download Full Thesis PDF &rarr;](../../static/Honours-Thesis-MVH-NN-VAR-Baloyi.pdf){.btn-khalanga target="_blank"}
 
 ### Details
-- **Degree:** B.Sc. (Honours) in Statistics & Data Science (Minor: Actuarial Science) — **University of Cape Town**
+- **Degree:** B.Sc. (Honours) in Statistics & Data Science (Minor: Actuarial Science, **74%**) — **University of Cape Town** (Graduated Dec 2025)
 - **Authors:** Thabang Bongani Junior Baloyi & Ditiro Letsoalo
+- **Supervisors:** Yuri Robbertze & Jake Stangroom
 
 ### Abstract
 Integrates **Vector AutoRegression (VAR)** multivariate time-series generators with **neural network hedging policies** to minimise hedging error variance in incomplete markets. Empirical and simulation evaluations show lower hedging error and improved risk–return trade-offs compared with classical parametric assumptions.

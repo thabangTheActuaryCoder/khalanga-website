@@ -1,21 +1,21 @@
 ---
-title: "Optional Decomposition of Supermartingales & Super-Hedging of American Options Using Deep Learning"
+title: "Understanding Health Insurance Cost Predictions Using Deep Neural Networks, Monte Carlo Simulation and Shapley Values"
 subtitle: "M.Sc. Mathematical Statistics Dissertation (Distinction, 80%) · University of the Free State · 2026"
-date: "2026-01-20"
+date: "2026-10-15"
 categories:
   - MSc Dissertation
-  - Stochastic Finance
+  - Explainable AI
   - Deep Learning
-  - Incomplete Markets
+  - Health Insurance
 image: "../../assets/img/cover-msc.png"
 ---
 
-[Download Proposal PDF &rarr;](../../static/MSc-Dissertation-Proposal-Baloyi-2026.pdf){.btn-khalanga target="_blank"}
-[Academic Records](https://github.com/thabangTheActuaryCoder/Masters-Degree){.btn-khalanga-outline target="_blank"}
+[View Codebase (dnnmcshap) &rarr;](https://github.com/thabangTheActuaryCoder/dnnmcshap){.btn-khalanga target="_blank"}
+[Masters Repository](https://github.com/thabangTheActuaryCoder/Masters-Degree){.btn-khalanga-outline target="_blank"}
 
 ### Details
-- **Degree:** M.Sc. in Mathematical Statistics & Actuarial Sciences — **University of the Free State** (2026, **Distinction — 80%**)
-- **Supervisor:** Mr. J. Blomerous (FASSA)
+- **Degree:** M.Sc. in Mathematical Statistics (Full Dissertation) — **University of the Free State** (Jan – Oct 2026, **GPA: 80% — With Distinction**)
+- **Supervisor:** Dr. J. M. Blomerus
 
 ### Research Overview
-Investigates the **optional decomposition theorem for supermartingales** in incomplete financial markets and develops deep-learning architectures to approximate optimal **super-hedging strategies for American-style contingent claims** where classical replication fails.
+Develops a bias-free deep neural network framework for health insurance cost prediction, integrating **Monte Carlo simulation** for input uncertainty quantification and **Shapley values** for model-agnostic, auditable interpretability. The three-layer empirical architecture (**predictive, distributional, and attributional**) bridges deep-learning predictive power with transparent actuarial pricing standards.

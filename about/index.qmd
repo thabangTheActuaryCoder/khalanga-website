@@ -16,6 +16,9 @@ about:
     - icon: github
       aria-label: "GitHub"
       href: https://github.com/thabangTheActuaryCoder
+    - text: "<i class='fa-brands fa-orcid'></i>"
+      aria-label: "ORCID"
+      href: https://orcid.org/0009-0004-7541-7959
     - icon: envelope-fill
       aria-label: "Email"
       href: mailto:baloyibongani1@gmail.com
@@ -97,7 +100,7 @@ I work as a **Senior Full-Stack AI Engineer** at **4S4**, and I am pursuing a **
 
 Outside of engineering and research, I build open-source study books, worked solutions, and LaTeX Beamer lectures for South African actuarial candidates through the [Khalanga Actuarial Series](../courses/index.qmd). Explore my quantitative research in [publications](../publication/index.qmd) or browse production code in [projects](../project/index.qmd).
 
-Get in touch by [sending me a note](../contact.qmd) — or download my [full CV (PDF)](../static/Thabang-Baloyi-CV.pdf)! <i class="fa-solid fa-feather-pointed" aria-hidden="true"></i>
+Get in touch by [sending me a note](../contact.qmd) — or download my recent CV ([Quant & Analytics CV](../static/Thabang-Baloyi-CV.pdf) · [Mixed CV](../static/Thabang-Baloyi-Mixed-CV.pdf) · [Academic CV](../static/Thabang-Baloyi-Academic-CV.pdf))! <i class="fa-solid fa-feather-pointed" aria-hidden="true"></i>
 
 :::
 
@@ -107,29 +110,30 @@ Get in touch by [sending me a note](../contact.qmd) — or download my [full CV 
 
 ::: {.g-col-6 #about-me-1}
 
-**Quantitative modeller turned full-stack AI engineer, driven by first-principles mathematics and reproducible code.**
+**Quantitative modeller, educator, and full-stack AI engineer driven by first-principles mathematics and reproducible code.**
 
-Across insurance, banking, and applied AI, I combine statistical modelling with production software engineering — working daily in **Python**, **R**, **SQL**, **PyTorch**, **TensorFlow**, **Spark/Databricks**, **AWS**, and **Azure**. I care deeply about making difficult mathematical ideas transparent, interactive, and human-friendly, whether through [ASSA board exam books](../courses/index.qmd) or [technical essays](../blog/index.qmd).
+Across insurance, banking, defence, and university teaching, I combine statistical and actuarial risk modelling with production software engineering — working daily in **Python**, **R**, **SQL**, **PyTorch**, **TensorFlow**, **Spark/Databricks**, **AWS**, and **Azure**. Alongside industry engineering, I have lectured Vector Calculus at **CPUT**, tutored mathematics at **UCT**, and publish open [ASSA board exam books](../courses/index.qmd) and [technical essays](../blog/index.qmd).
 
 <ul class="fa-ul">
-  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Senior Full-Stack AI Engineer</strong> ∙ 4S4 ∙ Jun 2026 – Present</li>
-  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Artificial Intelligence Engineer</strong> ∙ Full Stack ∙ Mar 2023 – May 2026</li>
-  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Junior Data Scientist &amp; Analyst</strong> ∙ Discovery Limited ∙ 2021 – 2022</li>
-  <li><span class="fa-li"><i class="fa-solid fa-certificate"></i></span><strong>ASSA Technical Exemptions</strong> (A112 &amp; A113) ∙ CFA Level I Candidate</li>
-  <li><span class="fa-li"><i class="fa-solid fa-certificate"></i></span><strong>Azure Machine Learning</strong> ∙ Microsoft ∙ 2025</li>
+  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Senior Full-Stack AI Engineer</strong> ∙ 4S4 (Cape Town) ∙ Jun 2026 – Present</li>
+  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Artificial Intelligence Engineer</strong> ∙ Full Stack (Cape Town) ∙ Mar 2023 – May 2026</li>
+  <li><span class="fa-li"><i class="fa-solid fa-chalkboard-user"></i></span><strong>Lecturer (Mathematics — Vector Calculus I)</strong> ∙ CPUT ∙ Aug – Dec 2025</li>
+  <li><span class="fa-li"><i class="fa-solid fa-chalkboard-user"></i></span><strong>Teaching Assistant &amp; Tutor (Mathematics)</strong> ∙ UCT ∙ Feb 2022 – Jul 2025</li>
+  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Group Risk Intern (Actuarial)</strong> ∙ Discovery Limited ∙ Jan 2021 – Dec 2022</li>
+  <li><span class="fa-li"><i class="fa-solid fa-certificate"></i></span><strong>ASSA Exemptions</strong> (A112 &amp; A113) ∙ CFA Level I Candidate ∙ Azure ML (2025)</li>
 </ul>
 
 :::
 
 ::: {.g-col-6 #about-me-2}
 
-My academic research focuses on stochastic finance, incomplete-market hedging, and explainable deep learning for actuarial pricing. For my MSc dissertation (awarded with **Distinction, 80%**), I investigated the optional decomposition of supermartingales and deep-learning super-hedging of American options in incomplete markets; my UCT Honours thesis combined Vector AutoRegression sample-path generators with neural networks for mean-variance hedging.
+My research sits at the intersection of **Bayesian & variational inference**, **explainable actuarial deep learning**, and **stochastic finance**. My Ph.D. at the University of Pretoria (supervised by **Prof. Janet van Niekerk**) investigates *Low-Rank Variational Bayes Corrections to the Laplace Approximation*. For my M.Sc. dissertation at UFS (**Distinction, 80%**), I built a three-layer DNN–Monte Carlo–Shapley framework for health insurance cost prediction; my UCT Honours thesis paired VAR sample-path generators with neural networks for mean-variance hedging in incomplete markets.
 
 <ul class="fa-ul">
-  <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>Ph.D. in Mathematical Statistics</strong> ∙ University of Pretoria ∙ In Progress</li>
+  <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>Ph.D. in Mathematical Statistics</strong> ∙ University of Pretoria ∙ Jan 2027 – Present</li>
   <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>M.Sc. in Mathematical Statistics</strong> (Distinction, 80%) ∙ University of the Free State ∙ 2026</li>
-  <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>B.Sc. (Hons) Statistics &amp; Data Science</strong> (Minor: Actuarial Science) ∙ University of Cape Town ∙ 2025</li>
-  <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>B.Com. Management Studies</strong> ∙ University of Cape Town ∙ 2022</li>
+  <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>B.Sc. (Hons) Statistics &amp; Data Science</strong> (Minor: Actuarial Science, 74%) ∙ UCT ∙ Dec 2025</li>
+  <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>B.Com. Management Studies</strong> (70%) ∙ University of Cape Town ∙ Mar 2023</li>
 </ul>
 
 > *"All models are wrong, but some are useful."* — George E. P. Box

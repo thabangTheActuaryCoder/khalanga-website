@@ -1,18 +1,20 @@
 ---
-title: "Ph.D. Research Track: Mathematical Statistics & Quantitative AI"
-subtitle: "Doctoral Research in Progress · University of Pretoria"
-date: "2026-10-01"
+title: "Low-Rank Variational Bayes Corrections to the Laplace Approximation"
+subtitle: "Ph.D. in Mathematical Statistics (In Progress) · University of Pretoria · Supervisor: Prof. Janet van Niekerk"
+date: "2027-01-15"
 categories:
   - PhD Research
+  - Variational Bayes
   - Mathematical Statistics
-  - Actuarial AI
+  - Laplace Approximation
 image: "../../assets/img/cover-phd.png"
 ---
 
 ### Details
-- **Degree:** Ph.D. in Mathematical Statistics (In Progress) — **University of Pretoria**
+- **Degree:** Ph.D. in Mathematical Statistics (Full Thesis) — **University of Pretoria**, Department of Statistics (Jan 2027 – Present)
+- **Supervisor:** Prof. Janet van Niekerk
+- **ORCID:** [0009-0004-7541-7959](https://orcid.org/0009-0004-7541-7959){target="_blank"}
 
-### Research Themes
-- Stochastic control and deep hedging under market frictions and incompleteness
-- Explainable deep learning and distributional neural networks (Log-Gamma, Tweedie) for actuarial pricing and reserving
-- Bridging asymptotic statistical guarantees with scalable production ML systems
+### Research Focus
+- Developing **low-rank variational Bayes corrections** to improve posterior accuracy beyond the Gaussian Laplace approximation in high-dimensional latent Gaussian and structured statistical models.
+- Broader applied agenda spanning deep-learning emulation and uncertainty quantification for insurance guarantee valuation, explainable ML for actuarial pricing, and incomplete-market hedging.
