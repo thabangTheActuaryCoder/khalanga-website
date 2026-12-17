@@ -1,6 +1,6 @@
 ---
 title: "Understanding Health Insurance Cost Predictions Using Deep Neural Networks, Monte Carlo Simulation and Shapley Values"
-subtitle: "M.Sc. Mathematical Statistics Dissertation (Distinction, 80%) · University of the Free State · 2026"
+subtitle: "M.Sc. Mathematical Statistics Dissertation (Distinction, 80% · 217 pp.) · University of the Free State · 2026"
 date: "2026-10-15"
 categories:
   - MSc Dissertation
@@ -10,12 +10,22 @@ categories:
 image: "../../assets/img/cover-msc.png"
 ---
 
-[View Codebase (dnnmcshap) &rarr;](https://github.com/thabangTheActuaryCoder/dnnmcshap){.btn-khalanga target="_blank"}
+[Download Full M.Sc. Dissertation PDF (217 pp.) &rarr;](../../static/Baloyi-MSc-Mathematical-Statistics-Dissertation-2026.pdf){.btn-khalanga target="_blank"}
+[Codebase (dnnmcshap)](https://github.com/thabangTheActuaryCoder/dnnmcshap){.btn-khalanga-outline target="_blank"}
 [Masters Repository](https://github.com/thabangTheActuaryCoder/Masters-Degree){.btn-khalanga-outline target="_blank"}
 
 ### Details
 - **Degree:** M.Sc. in Mathematical Statistics (Full Dissertation) — **University of the Free State** (Jan – Oct 2026, **GPA: 80% — With Distinction**)
 - **Supervisor:** Dr. J. M. Blomerus
+- **Length:** 217 pages
 
-### Research Overview
-Develops a bias-free deep neural network framework for health insurance cost prediction, integrating **Monte Carlo simulation** for input uncertainty quantification and **Shapley values** for model-agnostic, auditable interpretability. The three-layer empirical architecture (**predictive, distributional, and attributional**) bridges deep-learning predictive power with transparent actuarial pricing standards.
+### Abstract
+This dissertation develops a three-stage statistical framework for predicting health insurance costs by combining **Deep Neural Network (DNN) prediction**, **parametric Monte Carlo simulation** of policyholder inputs, and **threshold-conditional Shapley attribution** — studying the fitted network as a statistical object in its own right on a one-million-policyholder benchmark dataset.
+
+1. **Predictive Stage:** A five-phase architecture selection process compares the DNN against a traditional insurance pricing model (GLM), Random Forest, and gradient-boosted tree ensembles on held-out data.
+2. **Distributional Stage:** Parametric Monte Carlo simulation generates a large synthetic policyholder population passed through the fitted network to characterise full cost distributions and isolate high-cost tail regions.
+3. **Attributional Stage:** Cooperative game-theoretic Shapley decomposition quantifies each feature's marginal contribution globally and specifically within the highest-cost profiles, showing how key drivers shift from smoking status overall toward coverage level, medical history, and family medical history in the extreme tail.
+
+### Read Online
+
+<iframe src="../../static/Baloyi-MSc-Mathematical-Statistics-Dissertation-2026.pdf" width="100%" height="780px" style="border: 1px solid rgba(0,38,66,0.16); border-radius: 8px;" title="MSc Mathematical Statistics Dissertation PDF"></iframe>

@@ -1,6 +1,6 @@
 ---
 title: "Publications & Theses"
-subtitle: "Graduate dissertations, quantitative finance research, and doctoral work in mathematical statistics."
+subtitle: "Graduate dissertations, quantitative finance theses, and doctoral research in mathematical statistics."
 listing:
   contents: "*/index.qmd"
   sort: "date desc"
@@ -10,6 +10,12 @@ listing:
   sort-ui: true
   filter-ui: false
   fields: [image, title, subtitle, categories]
-  image-height: "190px"
 page-layout: full
 ---
+
+::: {.callout-note appearance="minimal"}
+**Direct PDF Downloads:**
+[M.Sc. Dissertation (UFS, 2026 · 217 pp.)](../static/Baloyi-MSc-Mathematical-Statistics-Dissertation-2026.pdf){target="_blank"} ·
+[B.Sc. Honours Thesis (UCT, 2024)](../static/Honours-Thesis-MVH-NN-VAR-Baloyi.pdf){target="_blank"} ·
+[Honours Research Poster](../static/Baloyi-Honours-Thesis-Poster.pdf){target="_blank"}
+:::

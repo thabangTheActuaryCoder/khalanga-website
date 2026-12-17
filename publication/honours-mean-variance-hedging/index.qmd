@@ -1,6 +1,6 @@
 ---
 title: "Mean-Variance Hedging with Neural Networks Using VAR Sample Path Generators"
-subtitle: "B.Sc. (Hons) Thesis · University of Cape Town · 2024/2025"
+subtitle: "B.Sc. (Hons) Thesis (Statistics & Data Science, 74%) · University of Cape Town · 2024/2025"
 date: "2025-02-01"
 categories:
   - Honours Thesis
@@ -10,7 +10,8 @@ categories:
 image: "../../assets/img/cover-hons.png"
 ---
 
-[Download Full Thesis PDF &rarr;](../../static/Honours-Thesis-MVH-NN-VAR-Baloyi.pdf){.btn-khalanga target="_blank"}
+[Download Full Honours Thesis PDF &rarr;](../../static/Honours-Thesis-MVH-NN-VAR-Baloyi.pdf){.btn-khalanga target="_blank"}
+[Download Research Poster PDF](../../static/Baloyi-Honours-Thesis-Poster.pdf){.btn-khalanga-outline target="_blank"}
 
 ### Details
 - **Degree:** B.Sc. (Honours) in Statistics & Data Science (Minor: Actuarial Science, **74%**) — **University of Cape Town** (Graduated Dec 2025)
@@ -18,4 +19,8 @@ image: "../../assets/img/cover-hons.png"
 - **Supervisors:** Yuri Robbertze & Jake Stangroom
 
 ### Abstract
-Integrates **Vector AutoRegression (VAR)** multivariate time-series generators with **neural network hedging policies** to minimise hedging error variance in incomplete markets. Empirical and simulation evaluations show lower hedging error and improved risk–return trade-offs compared with classical parametric assumptions.
+This thesis presents a novel approach to mean-variance hedging in incomplete financial markets by integrating **neural networks** with **Vector AutoRegression (VAR)** models as the underlying sample-path generator. Whereas classical hedging approaches rely on simplistic parametric assumptions that miss multivariate cross-asset dependencies, VAR-generated sample paths preserve temporal correlations across assets while neural networks learn optimal dynamic hedging strategies directly from simulated paths. Extensive simulations and empirical evaluations demonstrate lower hedging errors and improved risk–return trade-offs relative to traditional benchmarks.
+
+### Read Online
+
+<iframe src="../../static/Honours-Thesis-MVH-NN-VAR-Baloyi.pdf" width="100%" height="780px" style="border: 1px solid rgba(0,38,66,0.16); border-radius: 8px;" title="BSc Honours Thesis PDF"></iframe>
