@@ -1,0 +1,16 @@
+---
+title: "ASSA Subject A213: Contingencies"
+subtitle: "Life tables, assurances, joint-life, multiple-state models, reserves, profit testing & Excel CBA"
+date: "2026-12-14"
+categories:
+  - ASSA Board Exams
+  - Life Contingencies
+  - Excel
+  - Python
+image: "../../assets/img/cover-a213.svg"
+---
+
+[Open Live Study Book &rarr;](https://a213withkhalanga.vercel.app){.btn-khalanga target="_blank"}
+[View GitHub Repository](https://github.com/thabangTheActuaryCoder/ASSA-A213-Contingencies){.btn-khalanga-outline target="_blank"}
+
+Comprehensive **ASSA Subject A213 (CM1 Part 2 equivalent)** notes and 10 Beamer decks integrating first-principles derivations with Python and Excel CBA profit-testing & unit-linked zeroisation labs.

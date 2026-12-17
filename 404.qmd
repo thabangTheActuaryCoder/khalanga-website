@@ -1,0 +1,10 @@
+---
+title: "Page Not Found"
+page-layout: article
+---
+
+The page you requested couldn't be found — it may have moved or been renamed.
+
+- Return to the [Home page](index.qmd)
+- Read [About me](about/index.qmd)
+- Browse [ASSA Courses & Notes](courses/index.qmd) or [Projects](project/index.qmd)

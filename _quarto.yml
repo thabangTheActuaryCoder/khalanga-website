@@ -1,0 +1,92 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "static/**"
+
+website:
+  title: "Thabang Baloyi"
+  site-url: https://thabangbaloyi.vercel.app
+  description: "Senior Full-Stack AI Engineer, PhD Candidate in Mathematical Statistics, and Actuarial Researcher."
+  favicon: assets/img/khalanga-favicon.png
+  page-navigation: true
+  back-to-top-navigation: true
+  open-graph:
+    title: "Thabang Baloyi — Khalanga"
+    description: "Senior Full-Stack AI Engineer, PhD Candidate in Mathematical Statistics, and Actuarial Researcher."
+    image: assets/img/thabang-portrait.jpg
+  twitter-card:
+    title: "Thabang Baloyi — Khalanga"
+    description: "Senior Full-Stack AI Engineer, PhD Candidate in Mathematical Statistics, and Actuarial Researcher."
+    image: assets/img/thabang-portrait.jpg
+    card-style: summary_large_image
+
+  navbar:
+    logo: assets/img/khalanga-crest.png
+    logo-alt: "Khalanga — The Actuary Coder Crest"
+    title: "Thabang Baloyi"
+    tools:
+      - icon: github
+        href: https://github.com/thabangTheActuaryCoder
+        aria-label: "GitHub"
+    right:
+      - text: About
+        aria-label: "About Me"
+        href: about/index.qmd
+      - text: Courses & Notes
+        aria-label: "ASSA Board Exam Notes & Courses"
+        href: courses/index.qmd
+      - text: Projects
+        aria-label: "Project Portfolio"
+        href: project/index.qmd
+      - text: Publications
+        aria-label: "Publications & Theses"
+        href: publication/index.qmd
+      - text: Blog
+        aria-label: "Technical Writing & Blog"
+        href: blog/index.qmd
+
+  page-footer:
+    left: >-
+      &#169; 2026 Thabang Bongani Junior Baloyi &#8729; Made with [Quarto](https://quarto.org)
+    center: |
+      <a class="footer-icon me-2" href="/accessibility.html" title="Accessibility commitment" aria-label="Accessibility"><i class="fa-solid fa-universal-access"></i></a>
+      <a class="footer-icon me-2" href="https://linkedin.com/in/thabang-bongani-junior-baloyi" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+      <a class="footer-icon me-2" href="https://github.com/thabangTheActuaryCoder" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+      <a class="footer-icon me-2" href="mailto:baloyibongani1@gmail.com" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a class="footer-icon me-2" href="/static/Thabang-Baloyi-CV.pdf" title="Curriculum Vitae (PDF)" aria-label="CV" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines"></i></a>
+    right:
+      - text: "Accessibility"
+        aria-label: "Accessibility Commitment"
+        href: accessibility.qmd
+      - text: "Contact"
+        aria-label: "Contact"
+        href: contact.qmd
+      - text: "License"
+        aria-label: "MIT License"
+        href: license.qmd
+      - icon: rss
+        aria-label: "Blog RSS Feed"
+        href: blog/index.xml
+
+format:
+  html:
+    theme:
+      light:
+        - cosmo
+        - assets/khalanga-light.scss
+      dark:
+        - cosmo
+        - assets/khalanga-dark.scss
+    code-link: true
+    pagetitle: "{{< meta title >}}"
+    lightbox: true
+    include-in-header:
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Petrona:ital,wght@0,400;0,600;0,700;1,400&family=Red+Hat+Text:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+execute:
+  freeze: auto

@@ -1,0 +1,16 @@
+---
+title: "NWU CBMI: Statistical Learning with Applications in Python"
+subtitle: "Honours lecture slides & interactive course notes on supervised learning, regularisation & deep learning"
+date: "2026-12-12"
+categories:
+  - Statistical Learning
+  - Python
+  - Deep Learning
+  - Quarto
+image: "../../assets/img/cover-nwu.svg"
+---
+
+[Open Live Study Book &rarr;](https://thabangtheactuarycoder.github.io/NWU-CBMI-Statistical-Learning/){.btn-khalanga target="_blank"}
+[View GitHub Repository](https://github.com/thabangTheActuaryCoder/NWU-CBMI-Statistical-Learning){.btn-khalanga-outline target="_blank"}
+
+Interactive Honours-level course notes and Beamer lecture decks for **Statistical Learning with Applications in Python**, featuring visual intuition plots for bias–variance trade-offs, Ridge/Lasso regularisation paths, tree ensembles, MLPs, CNNs, RNNs, and attention architectures.

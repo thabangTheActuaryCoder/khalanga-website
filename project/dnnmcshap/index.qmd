@@ -1,0 +1,20 @@
+---
+title: "DNN–Monte Carlo–Shapley Framework"
+subtitle: "Explainable deep neural networks for health insurance cost analysis using Monte Carlo Shapley values"
+date: "2026-11-20"
+categories:
+  - Actuarial ML
+  - Explainable AI
+  - Python
+  - Deep Learning
+image: "../../assets/img/cover-dnnmcshap.svg"
+---
+
+[View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/dnnmcshap){.btn-khalanga target="_blank"}
+
+A research and modelling framework combining **Deep Neural Networks** with **Monte Carlo Shapley value attribution** to deliver both high predictive accuracy and actuarial interpretability on health insurance claim costs.
+
+### Key Capabilities
+- End-to-end training & hyperparameter validation for tabular insurance claim data
+- Monte Carlo Shapley estimation quantifying marginal feature contributions per policyholder
+- Bridges the gap between classical GLMs and black-box deep learning for regulatory explainability

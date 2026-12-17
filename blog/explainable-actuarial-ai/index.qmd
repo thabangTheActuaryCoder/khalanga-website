@@ -1,0 +1,16 @@
+---
+title: "Explainable Actuarial AI: Bridging Deep Learning and Classical GLMs"
+subtitle: "Why insurance pricing doesn't have to choose between predictive power and transparent, auditable risk factors."
+date: "2026-11-28"
+categories: [Explainable AI, Actuarial ML, Deep Learning, Shapley]
+image: "../../assets/img/cover-blog-shap.svg"
+---
+
+For decades, Generalised Linear Models (GLMs) have been the gold standard of insurance pricing — not because reality is log-linear, but because regulators, underwriters, and policyholders deserve transparent explanations of *why* a premium is what it is.
+
+In my projects [DNN–Monte Carlo–Shapley](../../project/dnnmcshap/index.qmd) and [Log-Gamma DNN](../../project/loggamma-dnn-insurance/index.qmd), I explore two complementary strategies for bringing deep learning safely into actuarial practice:
+
+- **Distributional discipline:** Keep actuarial deviance losses (Gamma, Poisson, Tweedie) and proper link functions intact inside the neural network output layer.
+- **Post-hoc game-theoretic attribution:** Use Monte Carlo Shapley approximations to decompose each policyholder's predicted claim cost into auditable additive feature contributions.
+
+As George E. P. Box famously reminded us: *"All models are wrong, but some are useful."* The goal is not complexity for its own sake, but disciplined, verifiable usefulness.

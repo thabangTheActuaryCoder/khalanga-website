@@ -1,0 +1,173 @@
+---
+title: "Thabang Baloyi"
+subtitle: "AI Engineer · Actuarial Researcher · PhD Candidate"
+image: ../assets/img/thabang-portrait.jpg
+image-alt: "Portrait of Thabang Bongani Junior Baloyi wearing a grey flat cap, tinted round glasses, cognac turtleneck, and UCT BSc Honours academic gown on stone steps"
+
+about:
+  template: trestles
+  image-width: 15em
+  image-shape: rounded
+  id: hero-heading
+  links:
+    - icon: linkedin
+      aria-label: "LinkedIn"
+      href: https://linkedin.com/in/thabang-bongani-junior-baloyi
+    - icon: github
+      aria-label: "GitHub"
+      href: https://github.com/thabangTheActuaryCoder
+    - icon: envelope-fill
+      aria-label: "Email"
+      href: mailto:baloyibongani1@gmail.com
+    - icon: file-earmark-text-fill
+      text: " "
+      aria-label: "Download CV"
+      href: ../static/Thabang-Baloyi-CV.pdf
+    - icon: universal-access
+      text: " "
+      aria-label: "Accessibility"
+      href: ../accessibility.qmd
+
+listing:
+  - id: courses
+    contents:
+      - "../courses/*/index.qmd"
+    sort: "date desc"
+    type: grid
+    grid-columns: 1
+    categories: false
+    sort-ui: false
+    filter-ui: false
+    fields: [image, title, subtitle]
+    max-items: 1
+    image-height: "180px"
+  - id: project
+    contents:
+      - "../project/*/index.qmd"
+    sort: "date desc"
+    type: grid
+    grid-columns: 1
+    categories: false
+    sort-ui: false
+    filter-ui: false
+    fields: [image, title, subtitle]
+    max-items: 1
+    image-height: "180px"
+  - id: blog
+    contents:
+      - "../blog/*/index.qmd"
+    sort: "date desc"
+    type: grid
+    grid-columns: 1
+    categories: false
+    sort-ui: false
+    filter-ui: false
+    fields: [image, title, subtitle]
+    max-items: 1
+    image-height: "180px"
+  - id: publication
+    contents:
+      - "../publication/*/index.qmd"
+    sort: "date desc"
+    type: grid
+    grid-columns: 1
+    categories: false
+    sort-ui: false
+    filter-ui: false
+    fields: [image, title, subtitle]
+    max-items: 1
+    image-height: "180px"
+
+format:
+  html:
+    page-layout: full
+
+header-includes: >
+  <link rel="stylesheet" href="../assets/about.css">
+resources:
+  - ../assets/about.css
+---
+
+::: {#hero-heading}
+<div class="welcome-title">Hey, I'm happy you're here</div>
+
+Thanks for stopping by!
+
+I work as a **Senior Full-Stack AI Engineer** at **4S4**, and I am pursuing a **Ph.D. in Mathematical Statistics** at the **University of Pretoria**. My work sits at the intersection of rigorous statistical theory, actuarial modelling, and end-to-end production AI systems.
+
+Outside of engineering and research, I build open-source study books, worked solutions, and LaTeX Beamer lectures for South African actuarial candidates through the [Khalanga Actuarial Series](../courses/index.qmd). Explore my quantitative research in [publications](../publication/index.qmd) or browse production code in [projects](../project/index.qmd).
+
+Get in touch by [sending me a note](../contact.qmd) — or download my [full CV (PDF)](../static/Thabang-Baloyi-CV.pdf)! <i class="fa-solid fa-feather-pointed" aria-hidden="true"></i>
+
+:::
+
+## About me {#about-me}
+
+::: {.grid}
+
+::: {.g-col-6 #about-me-1}
+
+**Quantitative modeller turned full-stack AI engineer, driven by first-principles mathematics and reproducible code.**
+
+Across insurance, banking, and applied AI, I combine statistical modelling with production software engineering — working daily in **Python**, **R**, **SQL**, **PyTorch**, **TensorFlow**, **Spark/Databricks**, **AWS**, and **Azure**. I care deeply about making difficult mathematical ideas transparent, interactive, and human-friendly, whether through [ASSA board exam books](../courses/index.qmd) or [technical essays](../blog/index.qmd).
+
+<ul class="fa-ul">
+  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Senior Full-Stack AI Engineer</strong> ∙ 4S4 ∙ Jun 2026 – Present</li>
+  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Artificial Intelligence Engineer</strong> ∙ Full Stack ∙ Mar 2023 – May 2026</li>
+  <li><span class="fa-li"><i class="fa-solid fa-briefcase"></i></span><strong>Junior Data Scientist &amp; Analyst</strong> ∙ Discovery Limited ∙ 2021 – 2022</li>
+  <li><span class="fa-li"><i class="fa-solid fa-certificate"></i></span><strong>ASSA Technical Exemptions</strong> (A112 &amp; A113) ∙ CFA Level I Candidate</li>
+  <li><span class="fa-li"><i class="fa-solid fa-certificate"></i></span><strong>Azure Machine Learning</strong> ∙ Microsoft ∙ 2025</li>
+</ul>
+
+:::
+
+::: {.g-col-6 #about-me-2}
+
+My academic research focuses on stochastic finance, incomplete-market hedging, and explainable deep learning for actuarial pricing. For my MSc dissertation (awarded with **Distinction, 80%**), I investigated the optional decomposition of supermartingales and deep-learning super-hedging of American options in incomplete markets; my UCT Honours thesis combined Vector AutoRegression sample-path generators with neural networks for mean-variance hedging.
+
+<ul class="fa-ul">
+  <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>Ph.D. in Mathematical Statistics</strong> ∙ University of Pretoria ∙ In Progress</li>
+  <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>M.Sc. in Mathematical Statistics</strong> (Distinction, 80%) ∙ University of the Free State ∙ 2026</li>
+  <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>B.Sc. (Hons) Statistics &amp; Data Science</strong> (Minor: Actuarial Science) ∙ University of Cape Town ∙ 2025</li>
+  <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span><strong>B.Com. Management Studies</strong> ∙ University of Cape Town ∙ 2022</li>
+</ul>
+
+> *"All models are wrong, but some are useful."* — George E. P. Box
+
+:::
+
+:::
+
+## Lately … {#lately}
+
+:::: {.grid}
+
+::: {.g-col-3}
+#### Courses & Notes
+::: {#courses}
+:::
+[See all &rarr;](../courses/index.qmd){.about-links .subtitle}
+:::
+
+::: {.g-col-3}
+#### Projects
+::: {#project}
+:::
+[See all &rarr;](../project/index.qmd){.about-links .subtitle}
+:::
+
+::: {.g-col-3}
+#### Blog
+::: {#blog}
+:::
+[See all &rarr;](../blog/index.qmd){.about-links .subtitle}
+:::
+
+::: {.g-col-3}
+#### Publications
+::: {#publication}
+:::
+[See all &rarr;](../publication/index.qmd){.about-links .subtitle}
+:::
+
+::::

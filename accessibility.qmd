@@ -1,0 +1,13 @@
+---
+title: "Accessibility"
+subtitle: "Commitment to an inclusive, readable web experience."
+page-layout: article
+---
+
+This website is built with [Quarto](https://quarto.org) and designed with accessibility as a core principle:
+
+- **Readable typography & zoom support:** Fluid `rem`-based type sizes (`Petrona` + `Red Hat Text`) with generous line-height (`1.68`) that scale cleanly up to 200% browser zoom without horizontal overflow.
+- **High-contrast light and dark themes:** Warm parchment light mode (`#FFFBF2` / `#002642`) and midnight navy dark mode (`#0E171E` / `#FAF0E3`) toggleable from the navigation bar and respectful of your system preference.
+- **Semantic navigation & keyboard focus:** Clear heading hierarchy, descriptive `alt` text on images, accessible `aria-label` attributes on icon links, and full keyboard navigation.
+
+If you encounter any accessibility barrier on this site or any of the ASSA study books, please email [baloyibongani1@gmail.com](mailto:baloyibongani1@gmail.com) so I can fix it promptly.

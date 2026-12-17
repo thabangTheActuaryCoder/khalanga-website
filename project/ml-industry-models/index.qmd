@@ -1,0 +1,14 @@
+---
+title: "Multi-Sector Industry ML Suite (Azure ML)"
+subtitle: "Production scikit-learn pipelines across Banking, Insurance, Retail & Mining with Azure ML deployment configs"
+date: "2026-06-01"
+categories:
+  - Machine Learning
+  - Azure ML
+  - Python
+image: "../../assets/img/cover-mlmodels.svg"
+---
+
+[View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/ml-industry-models){.btn-khalanga target="_blank"}
+
+A curated suite of supervised machine learning workflows spanning **Banking**, **Insurance**, **Retail**, and **Mining**, complete with reproducible preprocessing pipelines and **Azure Machine Learning** deployment configurations.

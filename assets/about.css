@@ -1,0 +1,144 @@
+/* About page (Trestles editorial sidebar + About Me 2-col + Lately 4-col showcase) */
+#title-block-header {
+  margin-bottom: 0;
+}
+
+.about-links.subtitle {
+  display: inline-block;
+  margin-top: 0.45rem;
+  font-family: "Red Hat Text", sans-serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  color: var(--kh-secondary);
+}
+
+.about-links.subtitle:hover {
+  color: var(--kh-secondary-light);
+  text-decoration: underline;
+}
+
+/* Warm card panel for left Trestles profile column */
+.about-entity {
+  background-color: var(--kh-bg-1);
+  border: 1px solid var(--kh-border);
+  padding: 2.5rem 1.5rem !important;
+  margin: 0 1.5rem 0 0;
+  border-radius: 10px;
+}
+
+.about-entity .about-image {
+  border-radius: 12px !important;
+  object-fit: cover;
+  object-position: center top;
+  box-shadow: 0 10px 26px rgba(0, 38, 66, 0.14);
+}
+
+.about-entity .title {
+  font-family: "Petrona", Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 700;
+  margin-top: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.about-entity .subtitle {
+  font-family: "Red Hat Text", sans-serif;
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--kh-primary-light);
+}
+
+.about-entity .about-links {
+  justify-content: center !important;
+  column-gap: 0.2rem !important;
+  font-size: 1.22rem !important;
+  margin-top: 0.8rem;
+}
+
+.about-entity .about-link {
+  padding: 0.3rem 0.45rem !important;
+  border: none !important;
+  color: var(--kh-secondary) !important;
+  text-decoration: none !important;
+}
+
+.about-entity .about-link:hover {
+  color: var(--kh-secondary-light) !important;
+  transform: translateY(-2px);
+}
+
+/* Right hero welcome heading */
+#hero-heading .welcome-title {
+  font-family: "Petrona", Georgia, serif;
+  font-size: clamp(2rem, 1.4rem + 1.8vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+  color: var(--kh-primary);
+}
+
+/* Section spacing */
+#about-me,
+#lately {
+  margin-top: 2.75rem;
+  padding-top: 0.5rem;
+}
+
+#about-me h2,
+#lately h2 {
+  font-size: 1.95rem;
+  font-weight: 700;
+  margin-bottom: 1.35rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--kh-border);
+}
+
+#lately h4 {
+  font-family: "Petrona", Georgia, serif;
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--kh-secondary);
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 991.98px) {
+  .about-entity {
+    margin: 0 0 2rem 0;
+  }
+
+  #lately .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  #lately .g-col-3 {
+    grid-column: span 1 !important;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  #about-me .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  #about-me .g-col-6 {
+    grid-column: span 1 !important;
+  }
+
+  #lately .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .about-entity .about-links {
+    font-size: 1.05rem !important;
+  }
+}

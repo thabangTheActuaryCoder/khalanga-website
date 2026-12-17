@@ -1,0 +1,14 @@
+---
+title: "Log-Gamma Deep Neural Network for Insurance Pricing"
+subtitle: "Actuarial claim severity modelling combining Gamma GLM distributional assumptions with neural networks in R"
+date: "2026-10-15"
+categories:
+  - Actuarial ML
+  - R
+  - Insurance Pricing
+image: "../../assets/img/cover-loggamma.svg"
+---
+
+[View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/loggamma-dnn-insurance){.btn-khalanga target="_blank"}
+
+Implements a **Log-Gamma Deep Neural Network** in **R** tailored for right-skewed insurance claim severity modelling, preserving actuarial deviance loss and link-function structure while capturing nonlinear feature interactions.

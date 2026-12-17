@@ -1,0 +1,15 @@
+---
+title: "ASSA Subject A214: Actuarial Economic Modelling"
+subtitle: "Utility theory, CAPM, Itô calculus, Black–Scholes, Greeks, ruin theory & run-off triangles"
+date: "2026-12-13"
+categories:
+  - ASSA Board Exams
+  - Quantitative Finance
+  - Stochastic Calculus
+image: "../../assets/img/cover-a214.svg"
+---
+
+[Open Live Study Book &rarr;](https://a214withkhalanga.vercel.app){.btn-khalanga target="_blank"}
+[View GitHub Repository](https://github.com/thabangTheActuaryCoder/ASSA-A214-Actuarial-Economic-Modelling){.btn-khalanga-outline target="_blank"}
+
+Full **ASSA Subject A214 (CM2 equivalent)** study notes and 10 Beamer decks bridging financial economics, stochastic asset models, term structures, ruin theory, reserving run-off triangles, binomial trees, and Black–Scholes option pricing.

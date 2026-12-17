@@ -1,0 +1,22 @@
+---
+title: "ASSA Subject A211: Financial Mathematics"
+subtitle: "Interactive Quarto study book, 10 Beamer decks, 40-question exam bank & visual cashflow timelines"
+date: "2026-12-17"
+categories:
+  - ASSA Board Exams
+  - Financial Mathematics
+  - Quarto
+  - LaTeX
+image: "../../assets/img/cover-a211.svg"
+---
+
+[Open Live Study Book &rarr;](https://a211withkhalanga.vercel.app){.btn-khalanga target="_blank"}
+[View GitHub Repository](https://github.com/thabangTheActuaryCoder/ASSA-A211-Financial-Mathematics){.btn-khalanga-outline target="_blank"}
+
+Aligned to the **2027 ASSA A211 syllabus**, ActEd CM1/CT1 foundations, Garrett's *Introduction to the Mathematics of Finance*, and **2019–2026 ASSA & IFoA past papers**.
+
+### Highlights
+- **11 structured chapters** with plain-English intuition callouts before every proof
+- **40-question Comprehensive Exam Bank** with step-by-step Python-verified solutions and 7 bespoke cashflow timeline diagrams
+- **Master Exam-Hack & Trick-Recognition Playbook** covering the 15 highest-frequency ASSA patterns (including $u$-substitution integrals, Garrett's Capital Gain Test, and annuity inequality proofs)
+- **10 downloadable LaTeX Beamer slide decks**

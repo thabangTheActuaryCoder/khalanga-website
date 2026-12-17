@@ -1,0 +1,15 @@
+---
+title: "SA Verify — National Verification System Prototype"
+subtitle: "Full-stack identity & document verification platform built with FastAPI, React, TypeScript & Mantine"
+date: "2026-09-10"
+categories:
+  - Full-Stack AI
+  - TypeScript
+  - FastAPI
+  - React
+image: "../../assets/img/cover-saverify.svg"
+---
+
+[View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/sa-verify){.btn-khalanga target="_blank"}
+
+A modern full-stack verification prototype engineered with a **FastAPI** backend and a **React + TypeScript + Mantine** interface, designed for fast, auditable verification workflows in South African institutional contexts.

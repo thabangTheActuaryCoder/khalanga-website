@@ -1,0 +1,16 @@
+---
+title: "ASSA Subject A111: Actuarial Statistics"
+subtitle: "Probability, GLMs, Bayesian credibility, R Paper B workflows & 10 Beamer decks"
+date: "2026-12-16"
+categories:
+  - ASSA Board Exams
+  - Statistics
+  - R
+  - Quarto
+image: "../../assets/img/cover-a111.svg"
+---
+
+[Open Live Study Book &rarr;](https://a111withkhalanga.vercel.app){.btn-khalanga target="_blank"}
+[View GitHub Repository](https://github.com/thabangTheActuaryCoder/ASSA-A111-Actuarial-Statistics){.btn-khalanga-outline target="_blank"}
+
+Complete open study notes and Beamer lectures for **ASSA Subject A111 (CS1 equivalent)** covering exploratory data analysis, univariate and joint distributions, MLE & bootstrap, hypothesis testing, linear models, GLMs, Bayesian credibility, and **Paper B (R)** computational workflows.

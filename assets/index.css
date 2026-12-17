@@ -1,0 +1,95 @@
+/* Home page (Solana split hero — editorial right-aligned text + circular crest) */
+.title {
+  font-family: "Petrona", Georgia, serif;
+  font-size: clamp(2.3rem, 1.5rem + 2.8vw, 3.35rem);
+  font-weight: 700;
+  line-height: 1.1 !important;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-family: "Petrona", Georgia, serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--kh-secondary);
+}
+
+.entity-contents {
+  text-align: right !important;
+  padding: 0 2rem;
+}
+
+.about-contents {
+  padding: 0 0 0 2rem !important;
+  font-size: 1.08rem;
+}
+
+.about-entity .about-links {
+  justify-content: flex-end !important;
+  column-gap: 0.25rem !important;
+  font-size: 1.25rem !important;
+  margin-top: 0.75rem;
+}
+
+.about-entity .about-link {
+  padding: 0.3rem 0.45rem !important;
+  border: none !important;
+  color: var(--kh-secondary) !important;
+  text-decoration: none !important;
+}
+
+.about-entity .about-link:hover {
+  color: var(--kh-secondary-light) !important;
+  transform: translateY(-2px);
+}
+
+.about-links.subtitle {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-family: "Red Hat Text", sans-serif;
+  font-size: 0.95rem !important;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--kh-secondary);
+}
+
+.about-links.subtitle:hover {
+  color: var(--kh-secondary-light);
+  text-decoration: underline;
+}
+
+.about-image {
+  padding: 0 1.5rem 0 0;
+  filter: drop-shadow(0 16px 32px rgba(0, 38, 66, 0.14));
+}
+
+@media screen and (max-width: 991.98px) {
+  .entity-contents {
+    order: 2 !important;
+    padding: 0 !important;
+    text-align: center !important;
+  }
+
+  .subtitle {
+    text-align: center !important;
+  }
+
+  .about-entity .about-links {
+    justify-content: center !important;
+    font-size: 1.15rem !important;
+  }
+
+  .about-contents {
+    padding: 0 !important;
+  }
+
+  .about-image {
+    order: 1 !important;
+    padding: 0 1.5rem !important;
+    margin-bottom: 1.25rem;
+  }
+}

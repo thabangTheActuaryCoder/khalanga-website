@@ -1,0 +1,16 @@
+---
+title: "ASSA Subject A212: Risk Modelling & Survival Analysis"
+subtitle: "Loss distributions, copulas, ARIMA, Markov chains, Kaplan–Meier, graduation & R Paper B"
+date: "2026-12-15"
+categories:
+  - ASSA Board Exams
+  - Survival Analysis
+  - R
+  - Python
+image: "../../assets/img/cover-a212.svg"
+---
+
+[Open Live Study Book &rarr;](https://a212withkhalanga.vercel.app){.btn-khalanga target="_blank"}
+[View GitHub Repository](https://github.com/thabangTheActuaryCoder/ASSA-A212-Risk-Modelling-and-Survival-Analysis){.btn-khalanga-outline target="_blank"}
+
+Full **ASSA Subject A212 (CS2 equivalent)** interactive Quarto study book and 10 Beamer slide decks covering compound loss distributions, extreme value theory, copulas, time series, Markov chains/processes, survival models, exposed-to-risk census formulae, mortality graduation, and machine learning.

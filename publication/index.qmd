@@ -1,0 +1,15 @@
+---
+title: "Publications & Theses"
+subtitle: "Graduate dissertations, quantitative finance research, and doctoral work in mathematical statistics."
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: grid
+  grid-columns: 3
+  categories: true
+  sort-ui: true
+  filter-ui: false
+  fields: [image, title, subtitle, categories]
+  image-height: "190px"
+page-layout: full
+---

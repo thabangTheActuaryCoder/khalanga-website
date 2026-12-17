@@ -1,0 +1,15 @@
+---
+title: "Courses & Actuarial Notes"
+subtitle: "Open-source interactive Quarto books, LaTeX Beamer slide decks, and worked exam banks for ASSA board exams and statistical learning."
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: grid
+  grid-columns: 3
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  fields: [image, title, subtitle, categories]
+  image-height: "190px"
+page-layout: full
+---

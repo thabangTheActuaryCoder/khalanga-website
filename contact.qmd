@@ -1,0 +1,38 @@
+---
+title: "Contact"
+subtitle: "Let's talk quantitative modelling, AI engineering, or actuarial board exams."
+page-layout: article
+---
+
+I am always glad to connect about **AI engineering**, **quantitative finance & actuarial research**, **speaking/teaching**, or **open educational collaborations**.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+
+### Direct Channels
+
+<ul class="fa-ul">
+  <li><span class="fa-li"><i class="fa-solid fa-envelope"></i></span><strong>Email:</strong> <a href="mailto:baloyibongani1@gmail.com">baloyibongani1@gmail.com</a></li>
+  <li><span class="fa-li"><i class="fa-brands fa-linkedin"></i></span><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/thabang-bongani-junior-baloyi" target="_blank" rel="noopener">thabang-bongani-junior-baloyi</a></li>
+  <li><span class="fa-li"><i class="fa-brands fa-github"></i></span><strong>GitHub:</strong> <a href="https://github.com/thabangTheActuaryCoder" target="_blank" rel="noopener">@thabangTheActuaryCoder</a></li>
+  <li><span class="fa-li"><i class="fa-solid fa-location-dot"></i></span><strong>Location:</strong> South Africa (English &amp; Xitsonga)</li>
+</ul>
+
+[Download CV (PDF)](static/Thabang-Baloyi-CV.pdf){.btn-khalanga target="_blank"}
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+
+### Open Actuarial Study Portals
+
+- [A111 — Actuarial Statistics](https://a111withkhalanga.vercel.app){target="_blank"}
+- [A211 — Financial Mathematics](https://a211withkhalanga.vercel.app){target="_blank"}
+- [A212 — Risk Modelling & Survival Analysis](https://a212withkhalanga.vercel.app){target="_blank"}
+- [A213 — Contingencies](https://a213withkhalanga.vercel.app){target="_blank"}
+- [A214 — Actuarial Economic Modelling](https://a214withkhalanga.vercel.app){target="_blank"}
+
+:::
+
+:::

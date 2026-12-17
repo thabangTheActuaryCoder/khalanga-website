@@ -1,0 +1,15 @@
+---
+title: "Full-Stack OCR + LLM Document Extraction"
+subtitle: "Automated financial document intelligence combining OCR, structured LLM extraction, and a React UI"
+date: "2026-07-12"
+categories:
+  - AI Engineering
+  - LLM
+  - OCR
+  - Full-Stack
+image: "../../assets/img/cover-gotyme.svg"
+---
+
+[View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/tymebank-document-extraction){.btn-khalanga target="_blank"}
+
+An end-to-end document extraction system pairing optical character recognition with schema-validated LLM extraction and a responsive React frontend for banking and onboarding workflows.

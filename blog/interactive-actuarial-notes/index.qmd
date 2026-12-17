@@ -1,0 +1,17 @@
+---
+title: "Building Interactive ASSA Actuarial Board Exam Books with Quarto, LaTeX & Python"
+subtitle: "How I unified human-friendly intuition, 50 Beamer slide decks, cashflow timelines, and Python-verified exam banks into one reproducible workflow."
+date: "2026-12-17"
+categories: [Quarto, Actuarial Science, LaTeX, Open Education]
+image: "../../assets/img/cover-blog-quarto.svg"
+---
+
+Preparing for South African actuarial board exams (ASSA `A111` through `A214`) often means juggling fragmented PDFs, handwritten proofs, formula tables, and past papers without ever seeing *why* a shortcut works.
+
+When I started building the **Khalanga Actuarial Series**, I set three non-negotiable rules:
+
+1. **Intuition before formulas:** Every chapter opens with a plain-English *Big Picture* callout explaining the financial or statistical mechanism before introducing notation.
+2. **Zero skipped algebra — and zero arithmetic drift:** Every worked example and exam-bank question is verified programmatically in Python so that rounding, tax rates, and cashflow timing are exact to the last decimal.
+3. **Visual number lines & exam-hack playbooks:** In Financial Mathematics (`A211`), drawing the cashflow timeline solves half the problem before a single annuity formula is written.
+
+You can explore all five live study books right now — starting with [A211 Financial Mathematics](https://a211withkhalanga.vercel.app){target="_blank"}.

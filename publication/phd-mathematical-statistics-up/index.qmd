@@ -1,0 +1,18 @@
+---
+title: "Ph.D. Research Track: Mathematical Statistics & Quantitative AI"
+subtitle: "Doctoral Research in Progress · University of Pretoria"
+date: "2026-10-01"
+categories:
+  - PhD Research
+  - Mathematical Statistics
+  - Actuarial AI
+image: "../../assets/img/cover-phd.svg"
+---
+
+### Details
+- **Degree:** Ph.D. in Mathematical Statistics (In Progress) — **University of Pretoria**
+
+### Research Themes
+- Stochastic control and deep hedging under market frictions and incompleteness
+- Explainable deep learning and distributional neural networks (Log-Gamma, Tweedie) for actuarial pricing and reserving
+- Bridging asymptotic statistical guarantees with scalable production ML systems

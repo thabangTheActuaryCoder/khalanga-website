@@ -1,0 +1,15 @@
+---
+title: "Projects"
+subtitle: "Selected open-source systems spanning actuarial machine learning, quantitative finance, cloud data pipelines, and full-stack AI engineering."
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: grid
+  grid-columns: 3
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  fields: [image, title, subtitle, categories]
+  image-height: "190px"
+page-layout: full
+---

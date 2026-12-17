@@ -1,0 +1,13 @@
+---
+title: "Blog & Essays"
+subtitle: "Notes on quantitative finance, actuarial board exam strategy, explainable AI, and reproducible technical publishing."
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  feed: true
+page-layout: full
+---

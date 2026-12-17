@@ -1,0 +1,15 @@
+---
+title: "Cloud Migration: Excel Actuarial Pricing to AWS"
+subtitle: "Re-architecting legacy spreadsheet pricing workflows onto AWS S3, Glue, Step Functions, EventBridge & Lambda"
+date: "2026-08-18"
+categories:
+  - Cloud Engineering
+  - AWS
+  - Actuarial Systems
+  - Python
+image: "../../assets/img/cover-aws.svg"
+---
+
+[View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/Momentum-Interview){.btn-khalanga target="_blank"}
+
+A production-minded architecture guide and reference implementation demonstrating how to migrate brittle Excel-based actuarial pricing models into a versioned, automated, event-driven **AWS pipeline** using **S3**, **AWS Glue**, **Step Functions**, **EventBridge**, and **Lambda**.
