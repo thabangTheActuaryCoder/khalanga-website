@@ -7,7 +7,7 @@ categories:
   - LLM
   - OCR
   - Full-Stack
-image: "../../assets/img/cover-gotyme.svg"
+image: "../../assets/img/cover-gotyme.png"
 ---
 
 [View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/tymebank-document-extraction){.btn-khalanga target="_blank"}

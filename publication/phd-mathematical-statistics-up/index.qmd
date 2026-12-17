@@ -6,7 +6,7 @@ categories:
   - PhD Research
   - Mathematical Statistics
   - Actuarial AI
-image: "../../assets/img/cover-phd.svg"
+image: "../../assets/img/cover-phd.png"
 ---
 
 ### Details

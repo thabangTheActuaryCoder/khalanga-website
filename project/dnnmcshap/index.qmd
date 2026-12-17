@@ -7,7 +7,7 @@ categories:
   - Explainable AI
   - Python
   - Deep Learning
-image: "../../assets/img/cover-dnnmcshap.svg"
+image: "../../assets/img/cover-dnnmcshap.png"
 ---
 
 [View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/dnnmcshap){.btn-khalanga target="_blank"}

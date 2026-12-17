@@ -7,7 +7,7 @@ categories:
   - AWS
   - Actuarial Systems
   - Python
-image: "../../assets/img/cover-aws.svg"
+image: "../../assets/img/cover-aws.png"
 ---
 
 [View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/Momentum-Interview){.btn-khalanga target="_blank"}

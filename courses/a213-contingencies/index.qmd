@@ -7,7 +7,7 @@ categories:
   - Life Contingencies
   - Excel
   - Python
-image: "../../assets/img/cover-a213.svg"
+image: "../../assets/img/cover-a213.png"
 ---
 
 [Open Live Study Book &rarr;](https://a213withkhalanga.vercel.app){.btn-khalanga target="_blank"}

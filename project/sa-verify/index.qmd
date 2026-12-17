@@ -7,7 +7,7 @@ categories:
   - TypeScript
   - FastAPI
   - React
-image: "../../assets/img/cover-saverify.svg"
+image: "../../assets/img/cover-saverify.png"
 ---
 
 [View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/sa-verify){.btn-khalanga target="_blank"}

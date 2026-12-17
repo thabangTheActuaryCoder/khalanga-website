@@ -7,7 +7,7 @@ categories:
   - Stochastic Finance
   - Deep Learning
   - Incomplete Markets
-image: "../../assets/img/cover-msc.svg"
+image: "../../assets/img/cover-msc.png"
 ---
 
 [Download Proposal PDF &rarr;](../../static/MSc-Dissertation-Proposal-Baloyi-2026.pdf){.btn-khalanga target="_blank"}

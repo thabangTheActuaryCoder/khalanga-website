@@ -7,7 +7,7 @@ categories:
   - Statistics
   - R
   - Quarto
-image: "../../assets/img/cover-a111.svg"
+image: "../../assets/img/cover-a111.png"
 ---
 
 [Open Live Study Book &rarr;](https://a111withkhalanga.vercel.app){.btn-khalanga target="_blank"}

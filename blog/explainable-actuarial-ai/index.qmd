@@ -3,7 +3,7 @@ title: "Explainable Actuarial AI: Bridging Deep Learning and Classical GLMs"
 subtitle: "Why insurance pricing doesn't have to choose between predictive power and transparent, auditable risk factors."
 date: "2026-11-28"
 categories: [Explainable AI, Actuarial ML, Deep Learning, Shapley]
-image: "../../assets/img/cover-blog-shap.svg"
+image: "../../assets/img/cover-blog-shap.png"
 ---
 
 For decades, Generalised Linear Models (GLMs) have been the gold standard of insurance pricing — not because reality is log-linear, but because regulators, underwriters, and policyholders deserve transparent explanations of *why* a premium is what it is.

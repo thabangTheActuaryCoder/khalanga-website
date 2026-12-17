@@ -6,7 +6,7 @@ categories:
   - Machine Learning
   - Azure ML
   - Python
-image: "../../assets/img/cover-mlmodels.svg"
+image: "../../assets/img/cover-mlmodels.png"
 ---
 
 [View on GitHub &rarr;](https://github.com/thabangTheActuaryCoder/ml-industry-models){.btn-khalanga target="_blank"}

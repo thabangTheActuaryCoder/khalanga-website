@@ -7,7 +7,7 @@ categories:
   - Survival Analysis
   - R
   - Python
-image: "../../assets/img/cover-a212.svg"
+image: "../../assets/img/cover-a212.png"
 ---
 
 [Open Live Study Book &rarr;](https://a212withkhalanga.vercel.app){.btn-khalanga target="_blank"}

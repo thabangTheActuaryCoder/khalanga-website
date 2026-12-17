@@ -3,7 +3,7 @@ title: "Building Interactive ASSA Actuarial Board Exam Books with Quarto, LaTeX 
 subtitle: "How I unified human-friendly intuition, 50 Beamer slide decks, cashflow timelines, and Python-verified exam banks into one reproducible workflow."
 date: "2026-12-17"
 categories: [Quarto, Actuarial Science, LaTeX, Open Education]
-image: "../../assets/img/cover-blog-quarto.svg"
+image: "../../assets/img/cover-blog-quarto.png"
 ---
 
 Preparing for South African actuarial board exams (ASSA `A111` through `A214`) often means juggling fragmented PDFs, handwritten proofs, formula tables, and past papers without ever seeing *why* a shortcut works.

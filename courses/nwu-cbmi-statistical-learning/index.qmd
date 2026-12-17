@@ -7,7 +7,7 @@ categories:
   - Python
   - Deep Learning
   - Quarto
-image: "../../assets/img/cover-nwu.svg"
+image: "../../assets/img/cover-nwu.png"
 ---
 
 [Open Live Study Book &rarr;](https://thabangtheactuarycoder.github.io/NWU-CBMI-Statistical-Learning/){.btn-khalanga target="_blank"}

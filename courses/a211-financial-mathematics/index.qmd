@@ -7,7 +7,7 @@ categories:
   - Financial Mathematics
   - Quarto
   - LaTeX
-image: "../../assets/img/cover-a211.svg"
+image: "../../assets/img/cover-a211.png"
 ---
 
 [Open Live Study Book &rarr;](https://a211withkhalanga.vercel.app){.btn-khalanga target="_blank"}

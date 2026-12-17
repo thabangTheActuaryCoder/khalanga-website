@@ -7,7 +7,7 @@ categories:
   - Mean-Variance Hedging
   - Neural Networks
   - VAR
-image: "../../assets/img/cover-hons.svg"
+image: "../../assets/img/cover-hons.png"
 ---
 
 [Download Full Thesis PDF &rarr;](../../static/Honours-Thesis-MVH-NN-VAR-Baloyi.pdf){.btn-khalanga target="_blank"}
